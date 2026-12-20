@@ -54,6 +54,7 @@ Entries are ordered alphabetically within each section. Entries marked "(maintai
 
 ## Open product databases
 
+- [Open Beauty Facts](https://world.openbeautyfacts.org/) - Collaborative open database of cosmetics and personal care products, keyed by barcode, from the Open Food Facts project.
 - [Open Food Facts data](https://world.openfoodfacts.org/data) - Daily exports of the Open Food Facts database, millions of food products keyed by barcode, under the Open Database License.
 - [Open Food Facts server](https://github.com/openfoodfacts/openfoodfacts-server) - Database, API server and website behind Open Food Facts, a collaborative database of food products.
 - [Open Library data dumps](https://openlibrary.org/developers/dumps) - Monthly bulk exports of Open Library's book and edition records, including ISBNs.
