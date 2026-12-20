@@ -4,7 +4,7 @@ A curated list of open source tools, open standards, open data and research for 
 
 Every online shop describes its products in its own way. The same pair of headphones can appear under a dozen titles, with the brand spelt differently, the colour in the title on one site and in a separate field on another, and a barcode on some listings and none on others. Before anyone can compare prices, build a search index or answer a question such as "who sells this and for how much", that data has to be collected from web pages, parsed into fields, tied to a stable identifier such as a GTIN (the number behind a barcode), and matched so that listings of the same product are recognised as one. This list collects the open projects, standards, datasets and papers for each of those steps.
 
-Entries are ordered alphabetically within each section. Entries marked "(maintained by the list authors)" are projects by the maintainers of this list; see [Disclosure](#disclosure).
+Entries are ordered alphabetically within each section. Entries marked "(maintained by the list authors)" are projects by the maintainers of this list, and entries marked "(maintained by the list authors' affiliates)" are by organisations related to them; see [Disclosure](#disclosure).
 
 ## Contents
 
@@ -77,11 +77,12 @@ Entries are ordered alphabetically within each section. Entries marked "(maintai
 ## Related lists
 
 - [Awesome Entity Resolution](https://github.com/OlivierBinette/Awesome-Entity-Resolution) - Entity resolution software, papers and resources.
+- [Awesome LLM Web Crawling](https://github.com/Skelf-Research/awesome-llm-web-crawling) - Open source crawlers, content extractors and HTML-to-Markdown tools for language model pipelines (maintained by the list authors' affiliates).
 - [Awesome Web Scraping](https://github.com/lorien/awesome-web-scraping) - Libraries, tools and APIs for web scraping and data processing.
 
 ## Disclosure
 
-Entries marked "(maintained by the list authors)" are maintained by cartiq-ai, which also maintains this list. They are held to the same inclusion criteria as every other entry and are not given priority in ordering.
+Entries marked "(maintained by the list authors)" are maintained by cartiq-ai, which also maintains this list. Entries marked "(maintained by the list authors' affiliates)" are maintained by organisations that share an owner with cartiq-ai. All of them are held to the same inclusion criteria as every other entry and are not given priority in ordering.
 
 ## Contributing
 
