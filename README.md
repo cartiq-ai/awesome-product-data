@@ -30,6 +30,7 @@ Entries are ordered alphabetically within each section. Entries marked "(maintai
 - [Crawl4AI](https://github.com/unclecode/crawl4ai) - Open source crawler that turns web pages into Markdown and structured data for language model pipelines.
 - [Crawlee](https://github.com/apify/crawlee) - Node.js library for crawling and browser automation, with request queues, proxy rotation and storage.
 - [extruct](https://github.com/scrapinghub/extruct) - Python library that extracts embedded metadata (JSON-LD, Microdata, RDFa and Open Graph) from HTML, where most product pages carry their schema.org data.
+- [Firecrawl](https://github.com/firecrawl/firecrawl) - Self-hostable crawler that turns web pages into Markdown and structured data through an API, handling JavaScript rendering, proxies and rate limits.
 - [LLM Scraper](https://github.com/mishushakov/llm-scraper) - TypeScript library that turns a web page into structured data described by a schema, using a language model.
 - [ScrapeGraphAI](https://github.com/ScrapeGraphAI/Scrapegraph-ai) - Python scraping library that builds extraction pipelines from a prompt and a language model.
 - [Scrapy](https://github.com/scrapy/scrapy) - Python framework for writing web crawlers and extracting structured data from pages.
