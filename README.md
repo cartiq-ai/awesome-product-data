@@ -31,6 +31,7 @@ Entries are ordered alphabetically within each section. Entries marked "(maintai
 - [Crawlee](https://github.com/apify/crawlee) - Node.js library for crawling and browser automation, with request queues, proxy rotation and storage.
 - [extruct](https://github.com/scrapinghub/extruct) - Python library that extracts embedded metadata (JSON-LD, Microdata, RDFa and Open Graph) from HTML, where most product pages carry their schema.org data.
 - [LLM Scraper](https://github.com/mishushakov/llm-scraper) - TypeScript library that turns a web page into structured data described by a schema, using a language model.
+- [mdcrawl](https://github.com/Skelf-Research/mdcrawl) - Open-source, self-hosted tool (v0.1.0, not yet on PyPI) to convert web pages to Markdown, run Redis-backed link and sitemap crawls, and extract JSON via OpenAI-compatible models *(maintained by the list authors' affiliates)*.
 - [ScrapeGraphAI](https://github.com/ScrapeGraphAI/Scrapegraph-ai) - Python scraping library that builds extraction pipelines from a prompt and a language model.
 - [Scrapy](https://github.com/scrapy/scrapy) - Python framework for writing web crawlers and extracting structured data from pages.
 - [web-poet](https://github.com/scrapinghub/web-poet) - Python library for writing page objects, reusable extraction code kept separate from the crawler that fetches the page.
