@@ -56,6 +56,7 @@ Entries are ordered alphabetically within each section. Entries marked "(maintai
 
 - [Open Beauty Facts](https://world.openbeautyfacts.org/) - Collaborative open database of cosmetics and personal care products, keyed by barcode, from the Open Food Facts project.
 - [Open Food Facts data](https://world.openfoodfacts.org/data) - Daily exports of the Open Food Facts database, millions of food products keyed by barcode, under the Open Database License.
+- [Open Food Facts JavaScript SDK](https://github.com/openfoodfacts/openfoodfacts-js) - Official JavaScript and TypeScript package for reading from the Open Food Facts API.
 - [Open Food Facts server](https://github.com/openfoodfacts/openfoodfacts-server) - Database, API server and website behind Open Food Facts, a collaborative database of food products.
 - [Open Library data dumps](https://openlibrary.org/developers/dumps) - Monthly bulk exports of Open Library's book and edition records, including ISBNs.
 - [Robotoff](https://github.com/openfoodfacts/robotoff) - Open Food Facts service that predicts product facts, such as brands, labels and categories, from photos and text.
